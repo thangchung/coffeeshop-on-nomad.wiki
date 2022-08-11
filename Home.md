@@ -10,6 +10,9 @@
   - https://medium.com/velotio-perspectives/a-practical-guide-to-hashicorp-consul-part-1-5ee778a7fcf4
   - MSA: https://tsh.io/blog/design-patterns-in-microservices-api-gateway-bff-and-more/
   - TCC, SAGA, XA, transaction messages: https://en.dtm.pub/guide/why.html
+    - https://github.com/dapr/dapr/issues/4939
+      - https://github.com/yedf2/dtm-dapr-sample
+    - https://github.com/cgillum/durabletask-dapr
 
 # Authentication on gateway
 - https://www.angulararchitects.io/aktuelles/the-solution-easier-and-more-secure-with-authentication-gateways/
