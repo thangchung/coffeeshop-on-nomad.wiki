@@ -1,7 +1,17 @@
-# gRPC load balancer using Consul ([grpc-dns](https://github.com/grpc/grpc/blob/master/doc/naming.md))
+# Consul Connect couldn't have multiple ports on one service.
+- https://discuss.hashicorp.com/t/can-a-service-advertise-multiple-ports/28431/4
+- https://discuss.hashicorp.com/t/is-there-a-way-to-have-nomad-bind-to-multiple-ports-for-http-and-https-side-by-side/18394
+- `Consul Connect HTTP and gRPC checks are not yet supported.` => https://www.hashicorp.com/blog/consul-connect-integration-in-hashicorp-nomad
+- https://github.com/hashicorp/consul/issues/5388
+- https://github.com/hashicorp/consul/issues/1202
+- https://github.com/hashicorp/consul/issues/5388
+  - It can only work with Kubernetes => https://www.consul.io/docs/k8s/connect#kubernetes-pods-with-multiple-ports
+
+
+# gRPC load balancer using Consul ([grpc-dns](https://github.com/grpc/grpc/blob/master/doc/naming.md)) ==> not work with grpc-dotnet - client load balancer :|
 - Golang: https://hackernoon.com/how-to-use-consul-as-a-host-resolver-in-grpc
 - Python: https://github.com/almaslennikov/consul-grpc-example/blob/master/name_resolver.py
-- C#: might try this approach https://docs.microsoft.com/en-us/aspnet/core/grpc/loadbalancing?view=aspnetcore-6.0#dnsresolverfactory, but for Consul resolves like Java and Python do
+- C#: might try this approach https://docs.microsoft.com/en-us/aspnet/core/grpc/loadbalancing?view=aspnetcore-6.0#dnsresolverfactory, but for Consul resolves as Java and Python do
   - https://pupli.net/2021/12/grpc-client-side-load-balancing-in-c/
 - All types of gRPC load balancers: https://github.com/jtattermusch/grpc-loadbalancing-kubernetes-examples
   - https://github.com/wicharypawel/net-core-grpc-load-balance 
