@@ -1,5 +1,6 @@
 # .NET backend
 - https://github.com/thangchung/coffeeshop-modular/wiki
+- Issue cannot run .NET 7 on nomad - docker driver: https://github.com/dotnet/sdk/issues/24759 (not solved now)
 
 # Consul Connect couldn't have multiple ports on one service.
 - https://discuss.hashicorp.com/t/can-a-service-advertise-multiple-ports/28431/4
