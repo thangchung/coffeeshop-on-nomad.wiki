@@ -32,3 +32,7 @@
 - https://www.angulararchitects.io/aktuelles/the-solution-easier-and-more-secure-with-authentication-gateways/
 - https://oauth2-proxy.github.io/oauth2-proxy/docs/configuration/oauth_provider/
 - 
+
+# Nomad
+- Traefix dashboard: https://traefik.io/blog/traefik-proxy-fully-integrates-with-hashicorp-nomad/
+- Rewrite URL on Nomad: https://doc.traefik.io/traefik/migration/v1-to-v2/#strip-and-rewrite-path-prefixes
